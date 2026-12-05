@@ -30,7 +30,7 @@ void main() {
       break;
     case '/':
       if (num2 == 0) {
-        print('cant ya ahbal');
+        print('cant do that');
         return;
       }
       result = num1 / num2;
